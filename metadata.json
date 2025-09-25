@@ -1,0 +1,7 @@
+{
+  "name": "AgriGenius: AI Farming Platform",
+  "description": "A modern, user-friendly, and responsive web application for an AI-powered High Yield Prediction & Crop Analysis Platform tailored for farmers and landowners. It includes features like yield prediction, pest detection, weather alerts, and a land leasing marketplace.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
